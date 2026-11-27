@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Javeria Zia</h1>
-<h3 align="center">A MERN STACK Developer (html, CSS, Tailwind, JavaScript, React, Node.js, Express, MongoDB) developer from Pakistan</h3>
-
+<h3 align="center">MERN STACK Developer | html, CSS, Tailwind, JavaScript, React, Node.js, Express, MongoDB |</h3>
+<p> I am a MERN Stack Website Developer with expertise in HTML, CSS, Tailwind CSS, JavaScript, React.js, Node.js, Express.js, and MongoDB, along with basic knowledge of Firebase. I am also proficient in Git & GitHub for version control and collaboration.</p>
+<p>What makes my work unique is my attention to detail and user experience. I ensure that every website I build is fully responsive across all devices - mobile, tablet, and desktop. I add a Dark & Light Mode Theme Toggle to every possible project for a personalized user experience. I also focus on adding smooth Hover Effects, Animations, Transitions, and Transformations to make the website feel alive and interactive.</p>
+<p>My design philosophy is simple: Aesthetic & Premium CSS - never too colourful and cheap, never too boring. I believe a website should look clean, elegant, and premium while being fully functional.</p>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=javeriya-shiekh&label=Profile%20views&color=0e75b6&style=flat" alt="javeriya-shiekh" /> </p>
 
 
